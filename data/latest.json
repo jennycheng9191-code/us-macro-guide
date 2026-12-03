@@ -1,5 +1,5 @@
 {
- "build_time": "2026-12-04 04:18",
+ "build_time": "2026-12-04 05:50",
  "summary": {
   "green": 52,
   "yellow": 6,
@@ -4671,10 +4671,10 @@
     }
    ],
    "extras": {
-    "10Y公債": 5.06
+    "10Y公債": 5.07
    },
    "also": {
-    "利差 vs DGS10": 2.1500000000000004
+    "利差 vs DGS10": 2.1399999999999997
    },
    "status": "green",
    "notes": [],
@@ -5551,18 +5551,14 @@
    "bond_dir": null
   },
   "treasury_general_account": {
-   "value": 1031.763,
-   "value_fmt": "1,032十億美元",
+   "value": 942.107,
+   "value_fmt": "942十億美元",
    "value_label": "",
-   "asof": "2026-12-01",
+   "asof": "2026-12-02",
    "asof_label": "",
-   "age_days": 2,
+   "age_days": 1,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-10-27",
-     "value": 1020.7
-    },
     {
      "date": "2026-10-28",
      "value": 1052.53
@@ -5654,13 +5650,17 @@
     {
      "date": "2026-12-01",
      "value": 1031.763
+    },
+    {
+     "date": "2026-12-02",
+     "value": 942.107
     }
    ],
    "extras": {},
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 92 百分位",
+   "note": "位於近 24 期的第 71 百分位",
    "source_label": "FiscalData DTS",
    "unit": "十億美元",
    "display": "level",
@@ -6254,18 +6254,14 @@
    "bond_dir": null
   },
   "reserve_balances_h_4_1": {
-   "value": 2963.667,
-   "value_fmt": "2,964十億美元",
+   "value": 2905.422,
+   "value_fmt": "2,905十億美元",
    "value_label": "",
-   "asof": "2026-11-25",
+   "asof": "2026-12-02",
    "asof_label": "",
-   "age_days": 2,
-   "new_since": "2026-11-28",
+   "age_days": 0,
+   "new_since": "2026-12-04",
    "history": [
-    {
-     "date": "2026-06-17",
-     "value": 3033.444
-    },
     {
      "date": "2026-06-24",
      "value": 2951.416
@@ -6357,13 +6353,17 @@
     {
      "date": "2026-11-25",
      "value": 2963.667
+    },
+    {
+     "date": "2026-12-02",
+     "value": 2905.422
     }
    ],
    "extras": {},
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 50 百分位",
+   "note": "位於近 24 期的第 12 百分位",
    "source_label": "FRED WRESBAL",
    "unit": "十億美元",
    "display": "level",
