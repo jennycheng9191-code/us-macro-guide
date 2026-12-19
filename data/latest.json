@@ -1,8 +1,8 @@
 {
- "build_time": "2026-12-19 09:45",
+ "build_time": "2026-12-20 06:33",
  "summary": {
-  "green": 55,
-  "yellow": 3,
+  "green": 56,
+  "yellow": 2,
   "gray": 0
  },
  "cards": {
@@ -3972,8 +3972,8 @@
    "value_fmt": "103.3",
    "value_label": "",
    "asof": "2026-11-01",
-   "asof_label": "",
-   "age_days": null,
+   "asof_label": "November",
+   "age_days": 18,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -4078,11 +4078,8 @@
     "預期指數": 83.6
    },
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "抓取例外：取得網頁失敗 https://www.conference-board.org/topics/consumer-confidence: HTTPSConnectionPool(host='www.conference-board.org', port=443): Read timed out. (read timeout=30)",
-    "本次未取得，沿用 2026-11-01 的前值"
-   ],
+   "status": "green",
+   "notes": [],
    "note": "位於近 24 期的第 83 百分位",
    "source_label": "Conference Board 官網新聞稿",
    "unit": "",
@@ -6465,8 +6462,8 @@
    "value_fmt": "12.4pp",
    "value_label": "",
    "asof": "2026-11-01",
-   "asof_label": "",
-   "age_days": null,
+   "asof_label": "November",
+   "age_days": 18,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -6573,8 +6570,7 @@
    "also": {},
    "status": "yellow",
    "notes": [
-    "抓取例外：取得網頁失敗 https://www.conference-board.org/topics/consumer-confidence: HTTPSConnectionPool(host='www.conference-board.org', port=443): Read timed out. (read timeout=30)",
-    "本次未取得，沿用 2026-11-01 的前值"
+    "關卡2：單期變動 9.30 超過歷史波動的 3 倍（8.43）"
    ],
    "note": "位於近 24 期的第 62 百分位",
    "source_label": "Conference Board 官網新聞稿",
