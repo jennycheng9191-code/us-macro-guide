@@ -1,8 +1,8 @@
 {
- "build_time": "2026-12-19 07:06",
+ "build_time": "2026-12-19 09:45",
  "summary": {
-  "green": 56,
-  "yellow": 2,
+  "green": 55,
+  "yellow": 3,
   "gray": 0
  },
  "cards": {
@@ -12,7 +12,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -131,7 +131,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -250,7 +250,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -368,7 +368,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -486,7 +486,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 48,
+   "age_days": 49,
    "new_since": "2026-11-26",
    "history": [
     {
@@ -606,7 +606,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 48,
+   "age_days": 49,
    "new_since": "2026-12-01",
    "history": [
     {
@@ -724,7 +724,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-16",
    "history": [
     {
@@ -842,7 +842,7 @@
    "value_label": "2026 年 12 月 預估",
    "asof": "2026-12-18",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "",
    "history": [
     {
@@ -922,7 +922,7 @@
    "value_label": "2026 年 11 月 預估",
    "asof": "2026-12-18",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "",
    "history": [
     {
@@ -1042,7 +1042,7 @@
    "value_label": "",
    "asof": "2026-12-18",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "",
    "history": [
     {
@@ -1158,7 +1158,7 @@
    "value_label": "3年期中位數",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-08",
    "history": [
     {
@@ -1394,7 +1394,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1510,7 +1510,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1626,7 +1626,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1744,7 +1744,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1862,7 +1862,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 48,
+   "age_days": 49,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -1981,7 +1981,7 @@
    "value_label": "",
    "asof": "2026-12-12",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "2026-12-18",
    "history": [
     {
@@ -2101,7 +2101,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2217,7 +2217,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2333,7 +2333,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -2449,7 +2449,7 @@
    "value_label": "",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 79,
+   "age_days": 80,
    "new_since": "2026-10-31",
    "history": [
     {
@@ -2567,7 +2567,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-12",
    "history": [
     {
@@ -2683,7 +2683,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2799,7 +2799,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2915,7 +2915,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -3031,7 +3031,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -3147,7 +3147,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -3263,7 +3263,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-17",
    "history": [
     {
@@ -3383,7 +3383,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-17",
    "history": [
     {
@@ -3501,7 +3501,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-17",
    "history": [
     {
@@ -3737,7 +3737,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 48,
+   "age_days": 49,
    "new_since": "2026-11-26",
    "history": [
     {
@@ -3972,8 +3972,8 @@
    "value_fmt": "103.3",
    "value_label": "",
    "asof": "2026-11-01",
-   "asof_label": "November",
-   "age_days": 17,
+   "asof_label": "",
+   "age_days": null,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -4078,8 +4078,11 @@
     "預期指數": 83.6
    },
    "also": {},
-   "status": "green",
-   "notes": [],
+   "status": "yellow",
+   "notes": [
+    "抓取例外：取得網頁失敗 https://www.conference-board.org/topics/consumer-confidence: HTTPSConnectionPool(host='www.conference-board.org', port=443): Read timed out. (read timeout=30)",
+    "本次未取得，沿用 2026-11-01 的前值"
+   ],
    "note": "位於近 24 期的第 83 百分位",
    "source_label": "Conference Board 官網新聞稿",
    "unit": "",
@@ -4111,7 +4114,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-18",
    "history": [
     {
@@ -4230,7 +4233,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 17,
+   "age_days": 18,
    "new_since": "2026-12-10",
    "history": [
     {
@@ -4302,7 +4305,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 48,
+   "age_days": 49,
    "new_since": "2026-11-26",
    "history": [
     {
@@ -4418,7 +4421,7 @@
    "value_label": "",
    "asof": "2026-09-01",
    "asof_label": "",
-   "age_days": 78,
+   "age_days": 79,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -4683,7 +4686,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-11-23",
    "asof_label": "",
-   "age_days": 25,
+   "age_days": 26,
    "new_since": "2026-11-24",
    "history": [
     {
@@ -4799,7 +4802,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-12-07",
    "asof_label": "",
-   "age_days": 11,
+   "age_days": 12,
    "new_since": "2026-12-08",
    "history": [
     {
@@ -4919,7 +4922,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-11-24",
    "asof_label": "",
-   "age_days": 24,
+   "age_days": 25,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -5039,7 +5042,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-11-25",
    "asof_label": "",
-   "age_days": 23,
+   "age_days": 24,
    "new_since": "2026-11-26",
    "history": [
     {
@@ -5159,7 +5162,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-12-08",
    "asof_label": "",
-   "age_days": 10,
+   "age_days": 11,
    "new_since": "2026-12-09",
    "history": [
     {
@@ -5280,7 +5283,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-11-18",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-19",
    "history": [
     {
@@ -5401,7 +5404,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-12-10",
    "asof_label": "",
-   "age_days": 8,
+   "age_days": 9,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -5522,7 +5525,7 @@
    "value_label": "",
    "asof": "2026-12-17",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 2,
    "new_since": "",
    "history": [
     {
@@ -5872,7 +5875,7 @@
    "value_label": "",
    "asof": "2026-12-11",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 2,
    "new_since": "2026-12-17",
    "history": [
     {
@@ -5990,7 +5993,7 @@
    "value_label": "",
    "asof": "2026-12-17",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 2,
    "new_since": "",
    "history": [
     {
@@ -6109,7 +6112,7 @@
    "value_label": "",
    "asof": "2026-12-18",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "",
    "history": [
     {
@@ -6343,7 +6346,7 @@
    "value_label": "",
    "asof": "2026-12-17",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 2,
    "new_since": "",
    "history": [
     {
@@ -6462,8 +6465,8 @@
    "value_fmt": "12.4pp",
    "value_label": "",
    "asof": "2026-11-01",
-   "asof_label": "November",
-   "age_days": 17,
+   "asof_label": "",
+   "age_days": null,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -6570,7 +6573,8 @@
    "also": {},
    "status": "yellow",
    "notes": [
-    "關卡2：單期變動 9.30 超過歷史波動的 3 倍（8.43）"
+    "抓取例外：取得網頁失敗 https://www.conference-board.org/topics/consumer-confidence: HTTPSConnectionPool(host='www.conference-board.org', port=443): Read timed out. (read timeout=30)",
+    "本次未取得，沿用 2026-11-01 的前值"
    ],
    "note": "位於近 24 期的第 62 百分位",
    "source_label": "Conference Board 官網新聞稿",
