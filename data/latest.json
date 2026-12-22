@@ -1,8 +1,8 @@
 {
- "build_time": "2026-12-22 11:31",
+ "build_time": "2026-12-23 07:58",
  "summary": {
-  "green": 57,
-  "yellow": 1,
+  "green": 58,
+  "yellow": 0,
   "gray": 0
  },
  "cards": {
@@ -840,9 +840,9 @@
    "value": 0.240733183865268,
    "value_fmt": "0.24%",
    "value_label": "2026 年 12 月 預估",
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 0,
    "new_since": "",
    "history": [
     {
@@ -904,6 +904,10 @@
     {
      "date": "2026-12-21",
      "value": 0.240733183865268
+    },
+    {
+     "date": "2026-12-22",
+     "value": 0.240733183865268
     }
    ],
    "extras": {
@@ -914,7 +918,7 @@
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "上期（2026-11）預估 +0.21%、實際 +0.24%，誤差在 0.1pp 內；創近 15 期新高",
+   "note": "上期（2026-11）預估 +0.21%、實際 +0.24%，誤差在 0.1pp 內；創近 16 期新高",
    "source_label": "Cleveland Fed 官方 JSON",
    "unit": "%",
    "display": "level",
@@ -924,15 +928,11 @@
    "value": 0.250676912436551,
    "value_fmt": "0.25%",
    "value_label": "2026 年 11 月 預估",
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 0,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-17",
-     "value": 0.263952783409193
-    },
     {
      "date": "2026-11-18",
      "value": 0.263952783409193
@@ -1024,6 +1024,10 @@
     {
      "date": "2026-12-21",
      "value": 0.250676912436551
+    },
+    {
+     "date": "2026-12-22",
+     "value": 0.250676912436551
     }
    ],
    "extras": {
@@ -1041,18 +1045,14 @@
    "bond_dir": 1
   },
   "5_year_5_year_forward_inflation_expectat": {
-   "value": 2.17,
-   "value_fmt": "2.17%",
+   "value": 2.16,
+   "value_fmt": "2.16%",
    "value_label": "",
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 0,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-17",
-     "value": 2.16
-    },
     {
      "date": "2026-11-18",
      "value": 2.15
@@ -1144,13 +1144,17 @@
     {
      "date": "2026-12-21",
      "value": 2.17
+    },
+    {
+     "date": "2026-12-22",
+     "value": 2.16
     }
    ],
    "extras": {},
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "距 2.5% 去錨警戒線尚有 0.33pp；創近 24 期新高",
+   "note": "距 2.5% 去錨警戒線尚有 0.34pp；位於近 24 期的第 96 百分位",
    "source_label": "FRED T5YIFR",
    "unit": "%",
    "display": "level",
@@ -3972,13 +3976,13 @@
    "bond_dir": 1
   },
   "conference_board_consumer_confidence": {
-   "value": 103.3,
-   "value_fmt": "103.3",
+   "value": 92.2,
+   "value_fmt": "92.2",
    "value_label": "",
-   "asof": "2026-11-01",
-   "asof_label": "November",
-   "age_days": 21,
-   "new_since": "2026-11-25",
+   "asof": "2026-12-01",
+   "asof_label": "December",
+   "age_days": 0,
+   "new_since": "2026-12-23",
    "history": [
     {
      "date": "2024-09-01",
@@ -4073,18 +4077,18 @@
      "value": 90.8
     },
     {
-     "date": "2026-11-01",
-     "value": 103.3
+     "date": "2026-12-01",
+     "value": 92.2
     }
    ],
    "extras": {
-    "現況指數": 132.8,
-    "預期指數": 83.6
+    "現況指數": 119.9,
+    "預期指數": 73.8
    },
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 83 百分位",
+   "note": "位於近 24 期的第 38 百分位",
    "source_label": "Conference Board 官網新聞稿",
    "unit": "",
    "display": "level",
@@ -4641,10 +4645,10 @@
     }
    ],
    "extras": {
-    "10Y公債": 4.98
+    "10Y公債": 5.02
    },
    "also": {
-    "利差 vs DGS10": 2.17
+    "利差 vs DGS10": 2.130000000000001
    },
    "status": "green",
    "notes": [],
@@ -5279,18 +5283,14 @@
    "bond_dir": null
   },
   "auction_20y": {
-   "value": 2.63,
-   "value_fmt": "2.63",
+   "value": 2.8,
+   "value_fmt": "2.80",
    "value_label": "bid-to-cover",
-   "asof": "2026-11-18",
+   "asof": "2026-12-22",
    "asof_label": "",
-   "age_days": 34,
-   "new_since": "2026-11-19",
+   "age_days": 0,
+   "new_since": "2026-12-23",
    "history": [
-    {
-     "date": "2024-12-17",
-     "value": 2.5
-    },
     {
      "date": "2025-01-22",
      "value": 2.75
@@ -5382,18 +5382,22 @@
     {
      "date": "2026-11-18",
      "value": 2.63
+    },
+    {
+     "date": "2026-12-22",
+     "value": 2.8
     }
    ],
    "extras": {
-    "券別": "20-Year Bond",
-    "得標利率(%)": 5.459,
-    "標售規模(十億美元)": 16.0,
-    "規模變動(十億美元)": 3.0
+    "券別": "19-Year 11-Month Bond（增額發行）",
+    "得標利率(%)": 5.44,
+    "標售規模(十億美元)": 13.0,
+    "規模變動(十億美元)": -3.0
    },
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "標售規模較上次增額 3.0十億美元；位於近 24 期的第 46 百分位",
+   "note": "標售規模較上次減額 3.0十億美元；位於近 24 期的第 96 百分位",
    "source_label": "TreasuryDirect 拍賣查詢",
    "unit": "",
    "display": "table",
@@ -5521,18 +5525,14 @@
    "bond_dir": null
   },
   "treasury_general_account": {
-   "value": 902.93,
-   "value_fmt": "903十億美元",
+   "value": 901.73,
+   "value_fmt": "902十億美元",
    "value_label": "",
-   "asof": "2026-12-18",
+   "asof": "2026-12-21",
    "asof_label": "",
-   "age_days": 4,
+   "age_days": 1,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-16",
-     "value": 924.618
-    },
     {
      "date": "2026-11-17",
      "value": 895.774
@@ -5624,13 +5624,17 @@
     {
      "date": "2026-12-18",
      "value": 902.93
+    },
+    {
+     "date": "2026-12-21",
+     "value": 901.73
     }
    ],
    "extras": {},
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 58 百分位",
+   "note": "連續 3 期走降、位於近 24 期的第 58 百分位",
    "source_label": "FiscalData DTS",
    "unit": "十億美元",
    "display": "level",
@@ -5989,18 +5993,14 @@
    "bond_dir": null
   },
   "sofr_minus_iorb": {
-   "value": 2.999999999999936,
-   "value_fmt": "3.0bp",
+   "value": 1.9999999999999574,
+   "value_fmt": "2.0bp",
    "value_label": "",
-   "asof": "2026-12-18",
+   "asof": "2026-12-21",
    "asof_label": "",
-   "age_days": 4,
+   "age_days": 1,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-16",
-     "value": 3.000000000000025
-    },
     {
      "date": "2026-11-17",
      "value": 2.0000000000000018
@@ -6092,34 +6092,34 @@
     {
      "date": "2026-12-18",
      "value": 2.999999999999936
+    },
+    {
+     "date": "2026-12-21",
+     "value": 1.9999999999999574
     }
    ],
    "extras": {
-    "SOFR": 4.18,
+    "SOFR": 4.17,
     "IORB": 4.15
    },
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "利差 3.0bp，近 5 個交易日有 4 日 SOFR 升穿 IORB；位於近 24 期的第 62 百分位",
+   "note": "利差 2.0bp，近 5 個交易日有 5 日 SOFR 升穿 IORB；位於近 24 期的第 46 百分位",
    "source_label": "FRED SOFR − IORB",
    "unit": "bp",
    "display": "level",
    "bond_dir": null
   },
   "overnight_reverse_repo_facility": {
-   "value": 0.296,
+   "value": 0.262,
    "value_fmt": "0十億美元",
    "value_label": "",
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 0,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-17",
-     "value": 0.351
-    },
     {
      "date": "2026-11-18",
      "value": 0.331
@@ -6211,13 +6211,17 @@
     {
      "date": "2026-12-21",
      "value": 0.296
+    },
+    {
+     "date": "2026-12-22",
+     "value": 0.262
     }
    ],
    "extras": {},
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 12 百分位",
+   "note": "連續 3 期走降、位於近 24 期的第 8 百分位",
    "source_label": "FRED RRPONTSYD",
    "unit": "十億美元",
    "display": "level",
@@ -6340,18 +6344,14 @@
    "bond_dir": null
   },
   "ice_bofa_credit_oas": {
-   "value": 0.97,
-   "value_fmt": "0.97%",
+   "value": 0.96,
+   "value_fmt": "0.96%",
    "value_label": "",
-   "asof": "2026-12-18",
+   "asof": "2026-12-21",
    "asof_label": "",
-   "age_days": 4,
+   "age_days": 1,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-17",
-     "value": 0.92
-    },
     {
      "date": "2026-11-18",
      "value": 0.93
@@ -6443,30 +6443,34 @@
     {
      "date": "2026-12-18",
      "value": 0.97
+    },
+    {
+     "date": "2026-12-21",
+     "value": 0.96
     }
    ],
    "extras": {
-    "HY": 3.65
+    "HY": 3.57
    },
    "also": {
-    "HY/IG 比": 3.7628865979381443
+    "HY/IG 比": 3.71875
    },
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 62 百分位",
+   "note": "連續 3 期走降、位於近 24 期的第 46 百分位",
    "source_label": "FRED BAMLC0A0CM",
    "unit": "%",
    "display": "level",
    "bond_dir": -1
   },
   "cb_labor_market_differential": {
-   "value": 12.4,
-   "value_fmt": "12.4pp",
+   "value": 5.9,
+   "value_fmt": "5.9pp",
    "value_label": "",
-   "asof": "2026-11-01",
-   "asof_label": "November",
-   "age_days": 21,
-   "new_since": "2026-11-25",
+   "asof": "2026-12-01",
+   "asof_label": "December",
+   "age_days": 0,
+   "new_since": "2026-12-23",
    "history": [
     {
      "date": "2024-09-01",
@@ -6561,20 +6565,18 @@
      "value": 3.1
     },
     {
-     "date": "2026-11-01",
-     "value": 12.4
+     "date": "2026-12-01",
+     "value": 5.9
     }
    ],
    "extras": {
-    "工作充足(%)": 30.8,
-    "工作難找(%)": 18.4
+    "工作充足(%)": 26.3,
+    "工作難找(%)": 20.4
    },
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "關卡2：單期變動 9.30 超過歷史波動的 3 倍（8.43）"
-   ],
-   "note": "位於近 24 期的第 62 百分位",
+   "status": "green",
+   "notes": [],
+   "note": "位於近 24 期的第 25 百分位",
    "source_label": "Conference Board 官網新聞稿",
    "unit": "pp",
    "display": "level",
