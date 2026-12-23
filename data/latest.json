@@ -1,5 +1,5 @@
 {
- "build_time": "2026-12-23 07:58",
+ "build_time": "2026-12-23 10:57",
  "summary": {
   "green": 58,
   "yellow": 0,
@@ -12,7 +12,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -131,7 +131,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -250,7 +250,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -368,7 +368,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -486,7 +486,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 52,
+   "age_days": 53,
    "new_since": "2026-11-26",
    "history": [
     {
@@ -606,7 +606,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 52,
+   "age_days": 53,
    "new_since": "2026-12-01",
    "history": [
     {
@@ -724,7 +724,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-16",
    "history": [
     {
@@ -842,7 +842,7 @@
    "value_label": "2026 年 12 月 預估",
    "asof": "2026-12-22",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "",
    "history": [
     {
@@ -930,7 +930,7 @@
    "value_label": "2026 年 11 月 預估",
    "asof": "2026-12-22",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "",
    "history": [
     {
@@ -1050,7 +1050,7 @@
    "value_label": "",
    "asof": "2026-12-22",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "",
    "history": [
     {
@@ -1166,7 +1166,7 @@
    "value_label": "3年期中位數",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-08",
    "history": [
     {
@@ -1402,7 +1402,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1518,7 +1518,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1634,7 +1634,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1752,7 +1752,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1870,7 +1870,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 52,
+   "age_days": 53,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -1989,7 +1989,7 @@
    "value_label": "",
    "asof": "2026-12-12",
    "asof_label": "",
-   "age_days": 4,
+   "age_days": 5,
    "new_since": "2026-12-18",
    "history": [
     {
@@ -2109,7 +2109,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2225,7 +2225,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2341,7 +2341,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -2457,7 +2457,7 @@
    "value_label": "",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 83,
+   "age_days": 84,
    "new_since": "2026-10-31",
    "history": [
     {
@@ -2575,7 +2575,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-12",
    "history": [
     {
@@ -2691,7 +2691,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2807,7 +2807,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2923,7 +2923,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -3039,7 +3039,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -3155,7 +3155,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -3271,7 +3271,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-17",
    "history": [
     {
@@ -3391,7 +3391,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-17",
    "history": [
     {
@@ -3509,7 +3509,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-17",
    "history": [
     {
@@ -3745,7 +3745,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 52,
+   "age_days": 53,
    "new_since": "2026-11-26",
    "history": [
     {
@@ -4119,7 +4119,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-18",
    "history": [
     {
@@ -4238,7 +4238,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 21,
+   "age_days": 22,
    "new_since": "2026-12-10",
    "history": [
     {
@@ -4310,7 +4310,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 52,
+   "age_days": 53,
    "new_since": "2026-11-26",
    "history": [
     {
@@ -4426,7 +4426,7 @@
    "value_label": "",
    "asof": "2026-09-01",
    "asof_label": "",
-   "age_days": 82,
+   "age_days": 83,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -4691,7 +4691,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-11-23",
    "asof_label": "",
-   "age_days": 29,
+   "age_days": 30,
    "new_since": "2026-11-24",
    "history": [
     {
@@ -4807,7 +4807,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-12-07",
    "asof_label": "",
-   "age_days": 15,
+   "age_days": 16,
    "new_since": "2026-12-08",
    "history": [
     {
@@ -4927,7 +4927,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-11-24",
    "asof_label": "",
-   "age_days": 28,
+   "age_days": 29,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -5047,7 +5047,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-11-25",
    "asof_label": "",
-   "age_days": 27,
+   "age_days": 28,
    "new_since": "2026-11-26",
    "history": [
     {
@@ -5167,7 +5167,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-12-08",
    "asof_label": "",
-   "age_days": 14,
+   "age_days": 15,
    "new_since": "2026-12-09",
    "history": [
     {
@@ -5288,7 +5288,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-12-22",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "2026-12-23",
    "history": [
     {
@@ -5409,7 +5409,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-12-10",
    "asof_label": "",
-   "age_days": 12,
+   "age_days": 13,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -5530,7 +5530,7 @@
    "value_label": "",
    "asof": "2026-12-21",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 2,
    "new_since": "",
    "history": [
     {
@@ -5880,7 +5880,7 @@
    "value_label": "",
    "asof": "2026-12-11",
    "asof_label": "",
-   "age_days": 5,
+   "age_days": 6,
    "new_since": "2026-12-17",
    "history": [
     {
@@ -5998,7 +5998,7 @@
    "value_label": "",
    "asof": "2026-12-21",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 2,
    "new_since": "",
    "history": [
     {
@@ -6117,7 +6117,7 @@
    "value_label": "",
    "asof": "2026-12-22",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "",
    "history": [
     {
@@ -6233,7 +6233,7 @@
    "value_label": "",
    "asof": "2026-12-16",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "2026-12-18",
    "history": [
     {
@@ -6349,7 +6349,7 @@
    "value_label": "",
    "asof": "2026-12-21",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 2,
    "new_since": "",
    "history": [
     {
