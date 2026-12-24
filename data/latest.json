@@ -1,8 +1,8 @@
 {
- "build_time": "2026-12-24 07:52",
+ "build_time": "2026-12-25 07:47",
  "summary": {
-  "green": 57,
-  "yellow": 1,
+  "green": 58,
+  "yellow": 0,
   "gray": 0
  },
  "cards": {
@@ -12,7 +12,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -131,7 +131,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -250,7 +250,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -368,7 +368,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -486,7 +486,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-24",
    "history": [
     {
@@ -606,7 +606,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-24",
    "history": [
     {
@@ -724,7 +724,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-16",
    "history": [
     {
@@ -840,7 +840,7 @@
    "value": 0.240733183865268,
    "value_fmt": "0.24%",
    "value_label": "2026 年 12 月 預估",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "asof_label": "",
    "age_days": 0,
    "new_since": "",
@@ -912,6 +912,10 @@
     {
      "date": "2026-12-23",
      "value": 0.240733183865268
+    },
+    {
+     "date": "2026-12-24",
+     "value": 0.240733183865268
     }
    ],
    "extras": {
@@ -922,7 +926,7 @@
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "上期（2026-11）預估 +0.21%、實際 +0.24%，誤差在 0.1pp 內；創近 17 期新高",
+   "note": "上期（2026-11）預估 +0.21%、實際 +0.24%，誤差在 0.1pp 內；創近 18 期新高",
    "source_label": "Cleveland Fed 官方 JSON",
    "unit": "%",
    "display": "level",
@@ -932,7 +936,7 @@
    "value": 0.280096673179923,
    "value_fmt": "0.28%",
    "value_label": "2026 年 12 月 預估",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "asof_label": "",
    "age_days": 0,
    "new_since": "",
@@ -1004,6 +1008,10 @@
     {
      "date": "2026-12-23",
      "value": 0.280096673179923
+    },
+    {
+     "date": "2026-12-24",
+     "value": 0.280096673179923
     }
    ],
    "extras": {
@@ -1012,29 +1020,23 @@
     "核心PCE年增": 3.37644529272123
    },
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "關卡2：單期變動 0.00 超過歷史波動的 3 倍（0.00）"
-   ],
-   "note": "上期（2026-11）預估 +0.25%、實際 +0.25%，誤差在 0.1pp 內；創近 17 期新高",
+   "status": "green",
+   "notes": [],
+   "note": "上期（2026-11）預估 +0.25%、實際 +0.25%，誤差在 0.1pp 內；創近 18 期新高",
    "source_label": "Cleveland Fed 官方 JSON",
    "unit": "%",
    "display": "level",
    "bond_dir": 1
   },
   "5_year_5_year_forward_inflation_expectat": {
-   "value": 2.16,
-   "value_fmt": "2.16%",
+   "value": 2.18,
+   "value_fmt": "2.18%",
    "value_label": "",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "asof_label": "",
    "age_days": 0,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-19",
-     "value": 2.1
-    },
     {
      "date": "2026-11-20",
      "value": 2.12
@@ -1126,13 +1128,17 @@
     {
      "date": "2026-12-23",
      "value": 2.16
+    },
+    {
+     "date": "2026-12-24",
+     "value": 2.18
     }
    ],
    "extras": {},
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "距 2.5% 去錨警戒線尚有 0.34pp；位於近 24 期的第 96 百分位",
+   "note": "距 2.5% 去錨警戒線尚有 0.32pp；創近 24 期新高",
    "source_label": "FRED T5YIFR",
    "unit": "%",
    "display": "level",
@@ -1144,7 +1150,7 @@
    "value_label": "3年期中位數",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-08",
    "history": [
     {
@@ -1380,7 +1386,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1496,7 +1502,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1612,7 +1618,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1730,7 +1736,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-05",
    "history": [
     {
@@ -1848,7 +1854,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 53,
+   "age_days": 54,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -1965,15 +1971,11 @@
    "value": 181000.0,
    "value_fmt": "181,000人",
    "value_label": "",
-   "asof": "2026-12-12",
+   "asof": "2026-12-19",
    "asof_label": "",
-   "age_days": 5,
-   "new_since": "2026-12-18",
+   "age_days": 0,
+   "new_since": "2026-12-25",
    "history": [
-    {
-     "date": "2026-07-04",
-     "value": 217000.0
-    },
     {
      "date": "2026-07-11",
      "value": 209000.0
@@ -2065,13 +2067,17 @@
     {
      "date": "2026-12-12",
      "value": 181000.0
+    },
+    {
+     "date": "2026-12-19",
+     "value": 181000.0
     }
    ],
    "extras": {
-    "續領": 1683000.0
+    "續領": 1652000.0
    },
    "also": {
-    "ma4": 187000.0
+    "ma4": 184500.0
    },
    "status": "green",
    "notes": [],
@@ -2087,7 +2093,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2203,7 +2209,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2319,7 +2325,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -2435,7 +2441,7 @@
    "value_label": "",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 84,
+   "age_days": 85,
    "new_since": "2026-10-31",
    "history": [
     {
@@ -2553,7 +2559,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-12",
    "history": [
     {
@@ -2669,7 +2675,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2785,7 +2791,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2901,7 +2907,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -3017,7 +3023,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -3133,7 +3139,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "2026 November",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -3249,7 +3255,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-17",
    "history": [
     {
@@ -3369,7 +3375,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-17",
    "history": [
     {
@@ -3487,7 +3493,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-17",
    "history": [
     {
@@ -3723,7 +3729,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-24",
    "history": [
     {
@@ -4097,7 +4103,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-18",
    "history": [
     {
@@ -4216,7 +4222,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-10",
    "history": [
     {
@@ -4288,7 +4294,7 @@
    "value_label": "",
    "asof": "2026-11-01",
    "asof_label": "",
-   "age_days": 22,
+   "age_days": 23,
    "new_since": "2026-12-24",
    "history": [
     {
@@ -4404,7 +4410,7 @@
    "value_label": "",
    "asof": "2026-09-01",
    "asof_label": "",
-   "age_days": 83,
+   "age_days": 84,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -4517,18 +4523,14 @@
    "bond_dir": 1
   },
   "30y_fixed_mortgage_rate_pmms": {
-   "value": 7.15,
-   "value_fmt": "7.15%",
+   "value": 7.21,
+   "value_fmt": "7.21%",
    "value_label": "",
-   "asof": "2026-12-17",
+   "asof": "2026-12-24",
    "asof_label": "",
    "age_days": 0,
-   "new_since": "2026-12-18",
+   "new_since": "2026-12-25",
    "history": [
-    {
-     "date": "2026-07-09",
-     "value": 6.49
-    },
     {
      "date": "2026-07-16",
      "value": 6.55
@@ -4620,17 +4622,21 @@
     {
      "date": "2026-12-17",
      "value": 7.15
+    },
+    {
+     "date": "2026-12-24",
+     "value": 7.21
     }
    ],
    "extras": {
     "10Y公債": 5.02
    },
    "also": {
-    "利差 vs DGS10": 2.130000000000001
+    "利差 vs DGS10": 2.1900000000000004
    },
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 58 百分位",
+   "note": "位於近 24 期的第 71 百分位",
    "source_label": "FRED MORTGAGE30US",
    "unit": "%",
    "display": "level",
@@ -4669,7 +4675,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-11-23",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-24",
    "history": [
     {
@@ -4785,7 +4791,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-12-07",
    "asof_label": "",
-   "age_days": 16,
+   "age_days": 17,
    "new_since": "2026-12-08",
    "history": [
     {
@@ -4905,7 +4911,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-11-24",
    "asof_label": "",
-   "age_days": 29,
+   "age_days": 30,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -5025,7 +5031,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-11-25",
    "asof_label": "",
-   "age_days": 28,
+   "age_days": 29,
    "new_since": "2026-11-26",
    "history": [
     {
@@ -5145,7 +5151,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-12-08",
    "asof_label": "",
-   "age_days": 15,
+   "age_days": 16,
    "new_since": "2026-12-09",
    "history": [
     {
@@ -5266,7 +5272,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-12-22",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 2,
    "new_since": "2026-12-23",
    "history": [
     {
@@ -5387,7 +5393,7 @@
    "value_label": "bid-to-cover",
    "asof": "2026-12-10",
    "asof_label": "",
-   "age_days": 13,
+   "age_days": 14,
    "new_since": "2026-12-11",
    "history": [
     {
@@ -5503,18 +5509,14 @@
    "bond_dir": null
   },
   "treasury_general_account": {
-   "value": 916.207,
-   "value_fmt": "916十億美元",
+   "value": 905.768,
+   "value_fmt": "906十億美元",
    "value_label": "",
-   "asof": "2026-12-22",
+   "asof": "2026-12-23",
    "asof_label": "",
    "age_days": 1,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-18",
-     "value": 921.222
-    },
     {
      "date": "2026-11-19",
      "value": 892.31
@@ -5606,6 +5608,10 @@
     {
      "date": "2026-12-22",
      "value": 916.207
+    },
+    {
+     "date": "2026-12-23",
+     "value": 905.768
     }
    ],
    "extras": {},
@@ -5971,18 +5977,14 @@
    "bond_dir": null
   },
   "sofr_minus_iorb": {
-   "value": 1.9999999999999574,
-   "value_fmt": "2.0bp",
+   "value": 4.0000000000000036,
+   "value_fmt": "4.0bp",
    "value_label": "",
-   "asof": "2026-12-22",
+   "asof": "2026-12-23",
    "asof_label": "",
    "age_days": 1,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-18",
-     "value": 0.0
-    },
     {
      "date": "2026-11-19",
      "value": 1.000000000000023
@@ -6074,34 +6076,34 @@
     {
      "date": "2026-12-22",
      "value": 1.9999999999999574
+    },
+    {
+     "date": "2026-12-23",
+     "value": 4.0000000000000036
     }
    ],
    "extras": {
-    "SOFR": 4.17,
+    "SOFR": 4.19,
     "IORB": 4.15
    },
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "利差 2.0bp，近 5 個交易日有 5 日 SOFR 升穿 IORB；位於近 24 期的第 50 百分位",
+   "note": "利差 4.0bp，近 5 個交易日有 5 日 SOFR 升穿 IORB；位於近 24 期的第 75 百分位",
    "source_label": "FRED SOFR − IORB",
    "unit": "bp",
    "display": "level",
    "bond_dir": null
   },
   "overnight_reverse_repo_facility": {
-   "value": 1.415,
+   "value": 0.85,
    "value_fmt": "1十億美元",
    "value_label": "",
-   "asof": "2026-12-23",
+   "asof": "2026-12-24",
    "asof_label": "",
    "age_days": 0,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-19",
-     "value": 0.405
-    },
     {
      "date": "2026-11-20",
      "value": 0.401
@@ -6193,13 +6195,17 @@
     {
      "date": "2026-12-23",
      "value": 1.415
+    },
+    {
+     "date": "2026-12-24",
+     "value": 0.85
     }
    ],
    "extras": {},
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 88 百分位",
+   "note": "位於近 24 期的第 75 百分位",
    "source_label": "FRED RRPONTSYD",
    "unit": "十億美元",
    "display": "level",
@@ -6211,7 +6217,7 @@
    "value_label": "",
    "asof": "2026-12-16",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 2,
    "new_since": "2026-12-18",
    "history": [
     {
@@ -6322,18 +6328,14 @@
    "bond_dir": null
   },
   "ice_bofa_credit_oas": {
-   "value": 0.97,
-   "value_fmt": "0.97%",
+   "value": 0.96,
+   "value_fmt": "0.96%",
    "value_label": "",
-   "asof": "2026-12-22",
+   "asof": "2026-12-23",
    "asof_label": "",
    "age_days": 1,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-19",
-     "value": 0.94
-    },
     {
      "date": "2026-11-20",
      "value": 0.98
@@ -6425,17 +6427,21 @@
     {
      "date": "2026-12-22",
      "value": 0.97
+    },
+    {
+     "date": "2026-12-23",
+     "value": 0.96
     }
    ],
    "extras": {
-    "HY": 3.58
+    "HY": 3.55
    },
    "also": {
-    "HY/IG 比": 3.6907216494845363
+    "HY/IG 比": 3.6979166666666665
    },
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 62 百分位",
+   "note": "位於近 24 期的第 42 百分位",
    "source_label": "FRED BAMLC0A0CM",
    "unit": "%",
    "display": "level",
