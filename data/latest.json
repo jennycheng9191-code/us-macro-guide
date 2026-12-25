@@ -1,8 +1,8 @@
 {
- "build_time": "2026-12-25 10:48",
+ "build_time": "2026-12-25 13:16",
  "summary": {
-  "green": 51,
-  "yellow": 7,
+  "green": 58,
+  "yellow": 0,
   "gray": 0
  },
  "cards": {
@@ -2208,8 +2208,8 @@
    "value_fmt": "54.2",
    "value_label": "",
    "asof": "2026-11-01",
-   "asof_label": "",
-   "age_days": null,
+   "asof_label": "2026 November",
+   "age_days": 24,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2311,11 +2311,8 @@
    ],
    "extras": {},
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "PR Newswire 的 ISM 發布索引未取得任何報告",
-    "本次未取得，沿用 2026-11-01 的前值"
-   ],
+   "status": "green",
+   "notes": [],
    "note": "高於 50 榮枯線；創近 24 期新高",
    "source_label": "ISM 官方新聞稿（PR Newswire）",
    "unit": "",
@@ -2327,8 +2324,8 @@
    "value_fmt": "48.9",
    "value_label": "",
    "asof": "2026-11-01",
-   "asof_label": "",
-   "age_days": null,
+   "asof_label": "2026 November",
+   "age_days": 24,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -2430,11 +2427,8 @@
    ],
    "extras": {},
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "PR Newswire 的 ISM 發布索引未取得任何報告",
-    "本次未取得，沿用 2026-11-01 的前值"
-   ],
+   "status": "green",
+   "notes": [],
    "note": "低於 50 榮枯線；位於近 24 期的第 54 百分位",
    "source_label": "ISM 官方新聞稿（PR Newswire）",
    "unit": "",
@@ -2680,8 +2674,8 @@
    "value_fmt": "55.4",
    "value_label": "",
    "asof": "2026-11-01",
-   "asof_label": "",
-   "age_days": null,
+   "asof_label": "2026 November",
+   "age_days": 24,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2783,11 +2777,8 @@
    ],
    "extras": {},
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "PR Newswire 的 ISM 發布索引未取得任何報告",
-    "本次未取得，沿用 2026-11-01 的前值"
-   ],
+   "status": "green",
+   "notes": [],
    "note": "高於 50 榮枯線；未跌破對應整體衰退的 45 門檻；位於近 24 期的第 92 百分位",
    "source_label": "ISM 官方新聞稿（PR Newswire）",
    "unit": "",
@@ -2799,8 +2790,8 @@
    "value_fmt": "56.9",
    "value_label": "",
    "asof": "2026-11-01",
-   "asof_label": "",
-   "age_days": null,
+   "asof_label": "2026 November",
+   "age_days": 24,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -2902,11 +2893,8 @@
    ],
    "extras": {},
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "PR Newswire 的 ISM 發布索引未取得任何報告",
-    "本次未取得，沿用 2026-11-01 的前值"
-   ],
+   "status": "green",
+   "notes": [],
    "note": "高於 50 榮枯線；連續 3 期走升、位於近 24 期的第 96 百分位",
    "source_label": "ISM 官方新聞稿（PR Newswire）",
    "unit": "",
@@ -2918,8 +2906,8 @@
    "value_fmt": "70.2",
    "value_label": "",
    "asof": "2026-11-01",
-   "asof_label": "",
-   "age_days": null,
+   "asof_label": "2026 November",
+   "age_days": 24,
    "new_since": "2026-12-02",
    "history": [
     {
@@ -3021,11 +3009,8 @@
    ],
    "extras": {},
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "PR Newswire 的 ISM 發布索引未取得任何報告",
-    "本次未取得，沿用 2026-11-01 的前值"
-   ],
+   "status": "green",
+   "notes": [],
    "note": "高於 50 榮枯線；位於近 24 期的第 62 百分位",
    "source_label": "ISM 官方新聞稿（PR Newswire）",
    "unit": "",
@@ -3037,8 +3022,8 @@
    "value_fmt": "55.8",
    "value_label": "",
    "asof": "2026-11-01",
-   "asof_label": "",
-   "age_days": null,
+   "asof_label": "2026 November",
+   "age_days": 24,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -3140,11 +3125,8 @@
    ],
    "extras": {},
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "PR Newswire 的 ISM 發布索引未取得任何報告",
-    "本次未取得，沿用 2026-11-01 的前值"
-   ],
+   "status": "green",
+   "notes": [],
    "note": "高於 50 榮枯線；位於近 24 期的第 96 百分位",
    "source_label": "ISM 官方新聞稿（PR Newswire）",
    "unit": "",
@@ -3156,8 +3138,8 @@
    "value_fmt": "68.5",
    "value_label": "",
    "asof": "2026-11-01",
-   "asof_label": "",
-   "age_days": null,
+   "asof_label": "2026 November",
+   "age_days": 24,
    "new_since": "2026-12-04",
    "history": [
     {
@@ -3259,11 +3241,8 @@
    ],
    "extras": {},
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "PR Newswire 的 ISM 發布索引未取得任何報告",
-    "本次未取得，沿用 2026-11-01 的前值"
-   ],
+   "status": "green",
+   "notes": [],
    "note": "高於 50 榮枯線；位於近 24 期的第 50 百分位",
    "source_label": "ISM 官方新聞稿（PR Newswire）",
    "unit": "",
