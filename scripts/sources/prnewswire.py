@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import os
 import re
+import sys
 import time
 
 from common import get_text
@@ -90,8 +91,11 @@ def _index() -> dict[str, list[dict]]:
     for page in range(1, ORG_PAGES + 1):
         try:
             html = get_text(f"{ORG}?page={page}&pagesize=100")
-        except Exception:                                   # noqa: BLE001
-            continue                                        # 單頁失敗只是歷史變短
+        except Exception as e:                              # noqa: BLE001
+            # 單頁失敗只是歷史變短；三頁全失敗時 ISM 七張卡會整批變黃燈，
+            # 所以一定要印出原因（原本靜默略過，2026-12-24 的 log 看不出為什麼）
+            print(f"  ! PR Newswire 索引第 {page} 頁取得失敗：{e}", file=sys.stderr)
+            continue
         for mo in SLUG.finditer(html):
             kind, raw, month, year = mo.groups()
             mi = MONTHS.get(month)
@@ -122,7 +126,8 @@ def _body(url: str) -> str:
         try:
             _body_cache[url] = _plain(get_text(url))
             time.sleep(0.3)                                 # 對來源客氣一點
-        except Exception:                                   # noqa: BLE001
+        except Exception as e:                              # noqa: BLE001
+            print(f"  ! PR Newswire 新聞稿取得失敗 {url}：{e}", file=sys.stderr)
             _body_cache[url] = ""
     return _body_cache[url]
 
