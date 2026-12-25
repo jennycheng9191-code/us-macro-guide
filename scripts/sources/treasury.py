@@ -96,14 +96,26 @@ def mts(m: dict) -> dict:
 
 
 _AUCTION_CACHE: dict[str, list[dict]] = {}
+_auction_error: str | None = None
 
 
 def _auctioned(sec_type: str) -> list[dict]:
-    """依證券型別抓拍賣紀錄，同一次 build 內快取——七張年期卡只打兩次 API。"""
+    """依證券型別抓拍賣紀錄，同一次 build 內快取——七張年期卡只打兩次 API。
+
+    失敗也要快取：2026-12-24 TreasuryDirect 連不上，七張卡各自重試 3 次、
+    每張等 99 秒，光這裡就耗掉 11 分半。第一張確認連不上後，其餘直接略過。
+    """
+    global _auction_error
     if sec_type not in _AUCTION_CACHE:
-        _AUCTION_CACHE[sec_type] = get_json(
-            "https://www.treasurydirect.gov/TA_WS/securities/auctioned",
-            {"format": "json", "type": sec_type, "pagesize": "250"})
+        if _auction_error:
+            raise RuntimeError(f"TreasuryDirect 本次已確認連不上，略過：{_auction_error}")
+        try:
+            _AUCTION_CACHE[sec_type] = get_json(
+                "https://www.treasurydirect.gov/TA_WS/securities/auctioned",
+                {"format": "json", "type": sec_type, "pagesize": "250"})
+        except Exception as e:                              # noqa: BLE001
+            _auction_error = str(e)
+            raise
     return _AUCTION_CACHE[sec_type]
 
 

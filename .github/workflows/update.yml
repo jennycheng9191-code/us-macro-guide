@@ -56,7 +56,21 @@ jobs:
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
-        run: python scripts/build.py
+        # 2026-12-24 踩坑：TreasuryDirect（7 張標售卡）與 PR Newswire（7 張 ISM 卡）
+        # 同時暫時抓不到，綠燈剩 43 張被下一步防呆擋下，下一次排程就自己恢復。
+        # 綠燈不足時等 10 分鐘重抓一次；仍不足才交給下一步判定失敗。
+        # ⚠️ 這裡的 45 要跟下一步的門檻一致，接新卡或刪卡時兩處一起改。
+        run: |
+          for attempt in 1 2; do
+            python scripts/build.py
+            green=$(python -c "import json; print(json.load(open('data/latest.json', encoding='utf-8'))['summary']['green'])")
+            [ "$green" -ge 45 ] && break
+            if [ "$attempt" -eq 1 ]; then
+              echo "::warning::綠燈只有 $green 張，10 分鐘後重抓一次"
+              git checkout -- data/latest.json data/scraped_history.json
+              sleep 600
+            fi
+          done
 
       - name: 檢查產出是否可用
         # 防呆：如果多數卡片都掛掉（例如金鑰過期），就讓流程失敗並保留舊資料，
