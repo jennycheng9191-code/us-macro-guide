@@ -1,8 +1,8 @@
 {
- "build_time": "2027-01-01 08:57",
+ "build_time": "2027-01-01 11:16",
  "summary": {
-  "green": 55,
-  "yellow": 3,
+  "green": 57,
+  "yellow": 1,
   "gray": 0
  },
  "cards": {
@@ -3996,8 +3996,8 @@
    "value_fmt": "92.2",
    "value_label": "",
    "asof": "2026-12-01",
-   "asof_label": "",
-   "age_days": null,
+   "asof_label": "December",
+   "age_days": 1,
    "new_since": "2026-12-23",
    "history": [
     {
@@ -4102,11 +4102,8 @@
     "預期指數": 73.8
    },
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "抓取例外：取得網頁失敗 https://www.conference-board.org/topics/consumer-confidence: 503 Server Error: Service Unavailable for url: https://www.conference-board.org/topics/consumer-confidence",
-    "本次未取得，沿用 2026-12-01 的前值"
-   ],
+   "status": "green",
+   "notes": [],
    "note": "位於近 24 期的第 50 百分位",
    "source_label": "Conference Board 官網新聞稿",
    "unit": "",
@@ -6492,8 +6489,8 @@
    "value_fmt": "5.9pp",
    "value_label": "",
    "asof": "2026-12-01",
-   "asof_label": "",
-   "age_days": null,
+   "asof_label": "December",
+   "age_days": 1,
    "new_since": "2026-12-23",
    "history": [
     {
@@ -6598,11 +6595,8 @@
     "工作難找(%)": 20.4
    },
    "also": {},
-   "status": "yellow",
-   "notes": [
-    "抓取例外：取得網頁失敗 https://www.conference-board.org/topics/consumer-confidence: 503 Server Error: Service Unavailable for url: https://www.conference-board.org/topics/consumer-confidence",
-    "本次未取得，沿用 2026-12-01 的前值"
-   ],
+   "status": "green",
+   "notes": [],
    "note": "位於近 24 期的第 33 百分位",
    "source_label": "Conference Board 官網新聞稿",
    "unit": "pp",
